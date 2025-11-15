@@ -1,0 +1,142 @@
+{
+  "project_info": {
+    "project_number": "783222200920",
+    "project_id": "unisync-c46e7",
+    "storage_bucket": "unisync-c46e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783222200920:android:2d4775bc60589a6c16482d",
+        "android_client_info": {
+          "package_name": "com.example.simplifiedunisync"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "783222200920-2brsffes5c3qaatb8pqilo1qrf85vd5j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.simplifiedunisync",
+            "certificate_hash": "2d9e231809d1504349796a0b6407dca1d41df12d"
+          }
+        },
+        {
+          "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd-p18CU6B3a9LYeLBSPPWRSCNoW9EDpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783222200920:android:c4e26a1421e24e2116482d",
+        "android_client_info": {
+          "package_name": "com.example.unisyncpoe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd-p18CU6B3a9LYeLBSPPWRSCNoW9EDpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783222200920:android:5340052d9cf6d46416482d",
+        "android_client_info": {
+          "package_name": "student.projects.unisync"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "783222200920-rbfo5gbta5f4580erqf5l84gsrj3urhd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "student.projects.unisync",
+            "certificate_hash": "2d9e231809d1504349796a0b6407dca1d41df12d"
+          }
+        },
+        {
+          "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd-p18CU6B3a9LYeLBSPPWRSCNoW9EDpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783222200920:android:b0f2cb75d29e0d0416482d",
+        "android_client_info": {
+          "package_name": "student.projects.unisyncapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd-p18CU6B3a9LYeLBSPPWRSCNoW9EDpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "783222200920-9g8k6il5ufqonjas6j1tufo41032gk4i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
